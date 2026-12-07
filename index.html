@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>چارة | تطبيقات وتعديلات أودو</title>
+<meta name="description" content="نبني تطبيقات مخصصة ونعدّل موديولات أودو حتى نختصر وقت شغلك ونحل المشاكل اللي تعطّل فريقك كل يوم.">
+<meta name="theme-color" content="#0B0B0B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_IQ">
+<meta property="og:title" content="چارة | تطبيقات وتعديلات أودو">
+<meta property="og:description" content="نبني تطبيقات مخصصة ونعدّل موديولات أودو حتى نختصر وقت شغلك ونحل المشاكل اللي تعطّل فريقك كل يوم.">
+<meta property="og:url" content="https://yazan-alaa.github.io/chara/">
+<link rel="canonical" href="https://yazan-alaa.github.io/chara/">
+<meta property="og:image" content="https://yazan-alaa.github.io/chara/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&amp;family=Space+Grotesk:wght@500;600&amp;display=swap">
+<style>
+body{margin:0;background:#0B0B0B}
+a{color:#FF8A55}a:hover{color:#FFFFFF}
+.pg,.pg *{box-sizing:border-box}
+.pg{direction:rtl;font-family:'Cairo',sans-serif;font-size:17px;line-height:1.75;color:#F4F3F0;background:#0B0B0B;overflow-x:clip}
+.pg h1,.pg h2,.pg h3,.pg p,.pg ol,.pg ul{margin:0;padding:0;list-style:none}
+.in{max-width:1200px;margin:0 auto;padding-inline:32px}
+.sec{padding-block:88px}
+.lat{font-family:'Space Grotesk',sans-serif;direction:ltr;unicode-bidi:isolate}
+.mut{color:#C9C9CF}
+.h2{font-size:44px;font-weight:700;line-height:1.35}
+.h3{font-size:30px;font-weight:700;line-height:1.4}
+.hero{background:radial-gradient(60% 62% at 50% 44%,rgba(255,107,44,.50),rgba(255,107,44,.14) 55%,transparent 78%),#0B0B0B}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 28px;padding:12px 24px;border-radius:18px;background:rgba(20,18,17,.55);border:1px solid rgba(255,255,255,.16)}
+.nav nav{display:flex;align-items:center;gap:8px}
+.nav nav a{white-space:nowrap;color:#FFFFFF;text-decoration:none;padding:8px 14px;border-radius:8px}
+.nav nav a:hover{background:rgba(255,255,255,.10)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 28px;border:0;border-radius:12px;background:#FF6B2C;color:#111111;font:700 18px/1.5 'Cairo',sans-serif;text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:#FF8A55;color:#111111}
+.btn.q{background:transparent;color:#FFFFFF;box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
+.btn.q:hover{background:rgba(255,255,255,.10)}
+.nav nav a.btn{min-height:44px;padding:6px 20px;font-size:16px;color:#111111;background:#FF6B2C}
+.pg a:focus-visible,.pg button:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}
+.cv{position:relative;height:min(410px,50vh)}
+.ask{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;margin-top:40px}
+.ask b{font-size:21px}
+.hr-s{display:none}
+.htx{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px 56px;align-items:end;padding-block:0 60px}
+.h1{font-size:60px;font-weight:700;line-height:1.3}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+.stage{margin-top:32px;border-radius:24px;padding:40px;background:radial-gradient(50% 90% at 50% 50%,rgba(255,107,44,.28),transparent 80%),#191716;border:1px solid rgba(255,255,255,.12)}
+.conv{display:grid;grid-template-columns:minmax(0,1fr) 190px minmax(0,1fr);gap:32px;align-items:center}
+.paper{background:#FFFFFF;color:#111111;border-radius:8px;padding:22px 24px;font-size:15px}
+.paper .hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:18px;font-weight:700;padding-bottom:10px;border-bottom:2px solid #111111}
+.ln{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;border-bottom:1px solid #E2DFDB}
+.ln:last-child{border-bottom:0}
+.ln b{white-space:nowrap}
+.stat{color:#A93A0B}
+.mid{text-align:center}
+.num{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:72px;line-height:1.1;color:#FF6B2C;font-variant-numeric:tabular-nums;direction:ltr}
+.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:28px}
+.v{transition:opacity .35s,transform .35s}
+.wait .v{opacity:0;transform:translateY(8px)}
+.wait .v.on{opacity:1;transform:none}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:36px}
+.trio h4{margin:0 0 4px;font-size:21px;font-weight:700}
+.hour{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:40px;align-items:center;margin-top:48px;padding-top:40px;border-top:1px solid rgba(255,255,255,.14)}
+.loc{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:24px;align-items:stretch}
+.map{position:relative;min-height:400px;border-radius:12px;overflow:hidden;background:#2A2624}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map .btn{position:absolute;bottom:20px;right:50%;transform:translateX(50%);white-space:nowrap}
+.wait .pin{opacity:0;transform:translateY(-120px)}
+.pin{transition:transform .5s cubic-bezier(.3,1.5,.5,1),opacity .2s}
+.wait .pin.on{opacity:1;transform:none}
+.serv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;margin-top:36px}
+.serv>div{border-top:3px solid #FF6B2C;padding-top:22px}
+.line{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:48px!important}
+.line li{position:relative;padding:34px 0 0 18px}
+.line li::before{content:'';position:absolute;top:7px;right:0;width:100%;height:3px;background:#6B625C}
+.line li:last-child::before{display:none}
+.line li::after{content:'';position:absolute;top:0;right:0;width:17px;height:17px;border-radius:3px;background:#B9B2AC}
+.line li:last-child::after{background:#FF6B2C;width:26px;height:26px;top:-4px}
+.line b{display:block;font-size:19px;line-height:1.5}
+.line span{display:block;font-size:15px;line-height:1.7}
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:72px;align-items:center}
+.how li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:20px;padding-block:20px}
+.sq{width:48px;height:48px;border-radius:7px;background:#FF6B2C;color:#111111;display:flex;align-items:center;justify-content:center;font:600 22px 'Space Grotesk',sans-serif}
+.talk{background:#FF6B2C;color:#111111}
+.talk .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:72px}
+.talk a{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:2px 16px;min-height:60px;padding:12px 22px;border-radius:12px;background:#111111;color:#FFFFFF;text-decoration:none;font-size:17px}
+.talk a:hover{background:#2B2725}
+@media (max-width:900px){
+.in{padding-inline:20px}.sec{padding-block:60px}.h1{font-size:44px}.h2{font-size:34px}.h3{font-size:25px}
+.cv{height:300px}.htx,.hour,.loc,.how,.talk .in{grid-template-columns:minmax(0,1fr)}.htx{padding-bottom:44px}
+.stage{padding:24px}.conv{grid-template-columns:minmax(0,1fr) 120px minmax(0,1fr);gap:16px}.num{font-size:44px}.paper{padding:16px}
+.trio{gap:22px}.how{gap:32px}.how svg{max-width:240px}.hour{gap:24px}
+.line{grid-template-columns:minmax(0,1fr)}.line li{padding:0 40px 26px 0}.line li::before{top:8px;right:7px;width:3px;height:100%}.line li::after{top:8px}.line li:last-child::after{top:6px;right:-4px}
+}
+@media (max-width:640px){
+.in{padding-inline:16px}.cv{height:210px}.h1{font-size:37px}.nav{padding:10px 12px;gap:4px}.nav nav{width:100%;justify-content:space-between;gap:0}.nav nav a{padding:8px 9px;font-size:16px}.nav nav a.btn{padding:6px 14px}
+.conv,.trio,.serv{grid-template-columns:minmax(0,1fr)}.serv{gap:32px}.stage{padding:16px;border-radius:18px}.num{font-size:60px}.map{min-height:320px}.foot .btn{width:100%}.htx .btn{flex:1 1 130px;padding-inline:12px}
+.cv{height:170px}.nav{flex-wrap:nowrap}.nav .wm{display:none!important}.nav>a svg{width:40px;height:40px;display:block}.nav nav{width:auto;flex:1;justify-content:flex-end}.nav nav a{padding:8px 7px;font-size:15px}.nav nav a.btn{padding:6px 11px;font-size:15px;margin-inline-start:4px}
+.stage{display:flex;flex-direction:column;gap:12px;margin-top:20px}.stage .conv,.stage .foot{display:contents}.stage .paper{padding:10px 14px}.stage .paper .hd{font-size:16px;padding-bottom:6px}.stage .ln{min-height:34px}
+.stage .paper:first-child{order:1}.stage .btn{order:2}.stage .mid{order:3;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:0 8px;line-height:1.5}.stage .mid .mut{width:100%}.stage .mid br,.stage .arr{display:none}.stage .num{font-size:40px}.stage .paper:last-child{order:4}.stage .foot>span{order:5}
+.hr-l{display:none}.hr-s{display:block}.ask .btn{width:100%}
+}
+@media (max-width:374px){.nav nav a:nth-child(3){display:none}}
+@media (prefers-reduced-motion:reduce){.v,.pin,.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="pg" id="top">
+
+<header class="hero">
+<div class="in" style="padding-top: 16px">
+<div class="nav">
+<a href="#top" style="text-decoration: none" aria-label="چارة، بداية الصفحة"><div style="display: flex; align-items: center; gap: 14px; direction: ltr"><svg viewBox="0 0 120 120" width="52" height="52" role="img" aria-label="رمز چارة"><path d="M98 30 H46 Q24 30 24 52 V68 Q24 90 46 90 H98" fill="none" stroke="#FFFFFF" stroke-width="16"></path><rect class="a-dot" style="--d: 0.30s" x="54" y="44" width="14" height="14" rx="2" fill="#FF6B2C"></rect><rect class="a-dot" style="--d: 0.42s" x="74" y="44" width="14" height="14" rx="2" fill="#FF6B2C"></rect><rect class="a-dot" style="--d: 0.54s" x="64" y="62" width="14" height="14" rx="2" fill="#FF6B2C"></rect></svg><div class="wm" style="display: flex; flex-direction: column; gap: 8px; direction: ltr; transform: skewX(-12deg)"><svg viewBox="0 -10 346 86" width="150" height="37" role="img" aria-label="CHARA"><g fill="none" stroke="#FFFFFF" stroke-width="16"><path d="M50 0 H24 Q6 0 6 18 V42 Q6 60 24 60 H50"></path><path d="M78 -8 V68 M122 -8 V68 M78 30 H122"></path><path d="M150 68 V18 Q150 0 168 0 H176 Q194 0 194 18 V68"></path><path d="M222 68 V0 H248 Q266 0 266 16 Q266 32 248 32 H222 M244 32 L266 68"></path><path d="M294 68 V18 Q294 0 312 0 H320 Q338 0 338 18 V68"></path></g><rect x="164" y="30" width="16" height="16" rx="2" fill="#FF6B2C"></rect><rect x="308" y="30" width="16" height="16" rx="2" fill="#FF6B2C"></rect></svg><div style="width: 150px; display: flex; align-items: center; gap: 6px; direction: ltr"><div style="flex: 1; height: 2px; background: #FF6B2C"></div><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 11px; letter-spacing: 4px; line-height: 1.2; color: #D6D6DA">TECH</span></div></div></div></a>
+<nav aria-label="الأقسام"><a href="#work">شغلنا</a><a href="#services">الخدمات</a><a href="#story">قصتنا</a><a class="btn" href="#contact">احچي ويانا</a></nav>
+</div>
+</div>
+<div class="cv"><canvas data-logo3d="1" role="img" aria-label="شعار چارة ثلاثي الأبعاد" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas></div>
+<div class="in htx">
+<h1 class="h1">كل مشكلة بأودو،<br>الها&nbsp;<span style="color: #FF6B2C">چارة.</span></h1>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<p style="font-size: 19px; color: #DEDBD7">نبني تطبيقات مخصصة ونعدّل موديولات أودو حتى نختصر وقت شغلك ونحل المشاكل اللي تعطّل فريقك كل يوم.</p>
+<div class="row"><a class="btn" href="#work">شوف شغلنا</a><a class="btn q" href="#contact">احچي ويانا</a></div>
+</div>
+</div>
+</header>
+
+<main>
+<section id="work" class="in sec">
+<h2 class="h2">مشاكل حلّيناها</h2>
+<h3 class="h3" style="margin-top: 28px">من طلب الشراء لعرض السعر، بأقل من 20 ثانية</h3>
+<div class="stage" data-demo="quote">
+<div class="conv">
+<div class="paper">
+<div class="hd"><span>طلب شراء الزبون</span><span class="lat">PO-1042</span></div>
+<div class="ln"><span>من</span><b>شركة النخيل</b></div>
+<div class="ln"><span>كيبل شبكة</span><b>4</b></div>
+<div class="ln"><span>سويچ 24 منفذ</span><b>2</b></div>
+<div class="ln"><span>راوتر</span><b>5</b></div>
+<div class="ln"><span>الأسعار</span><span>يحتاج عرض سعر</span></div>
+</div>
+<div class="mid">
+<div class="mut">كان ياخذ ساعة،<br> وصار أقل من</div>
+<div class="num" data-num="1">20</div>
+<div style="font-size: 22px; font-weight: 700" data-unit="1">ثانية</div>
+<svg class="arr" width="72" height="28" viewBox="0 0 72 28" fill="none" stroke="#FF6B2C" stroke-width="4" aria-hidden="true"><path d="M70 14H4M16 3L4 14l12 11"></path></svg>
+</div>
+<div class="paper">
+<div class="hd"><span>عرض سعر بأودو</span><span class="stat" data-stat="1">جاهز</span></div>
+<div class="ln"><span>الزبون</span><b class="v">شركة النخيل</b></div>
+<div class="ln"><span>كيبل شبكة × 4</span><b class="v">600,000</b></div>
+<div class="ln"><span>سويچ 24 منفذ × 2</span><b class="v">550,000</b></div>
+<div class="ln"><span>راوتر × 5</span><b class="v">300,000</b></div>
+<div class="ln" style="font-size: 17px"><b>المجموع</b><b class="v">1,450,000 د.ع</b></div>
+</div>
+</div>
+<div class="foot"><button type="button" class="btn" data-run="1">حوّل الطلب لعرض سعر</button><span class="mut" style="font-size: 15px">عرض مسرّع، والبيانات تجريبية.</span></div>
+</div>
+<div class="trio">
+<div><h4>المشكلة</h4><p class="mut">تحويل طلب الشراء اللي يجي من الزبون لعرض سعر بأودو كان ياخذ حوالي ساعة شغل يدوي لكل طلب.</p></div>
+<div><h4>الچارة</h4><p class="mut">تطبيق يحوّل طلب الشراء لعرض سعر جاهز، ويتعرّف على الزبون تلقائياً بعد ما تعرّفه عليه أول مرة، فما تحتاج تدخل بياناته من جديد.</p></div>
+<div><h4>النتيجة</h4><p class="mut">الشغلة اللي كانت تاخذ ساعة صارت تخلص بثواني، والفريق يتفرغ للشغل اللي يحتاجه فعلاً.</p></div>
+</div>
+<div class="ask"><b>عندك شغلة تاخذ ساعة مثل هاي؟</b><a class="btn" href="https://wa.me/9647824470534?text=%D9%87%D9%84%D9%88%20%DA%86%D8%A7%D8%B1%D8%A9%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D9%88%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B4%D8%BA%D9%84%D8%A9%20%D9%85%D8%B4%D8%A7%D8%A8%D9%87%D8%A9%3A%20">راسلنا واتساب</a></div>
+<div class="hour">
+<div><h3 class="h3">هاي ساعة من شغل فريقك</h3><p class="mut" style="margin-top: 8px">كل مربع دقيقة. الجزء البرتقالي هو الـ20 ثانية اللي يحتاجها الطلب هسه.</p></div>
+<svg class="hr-l" viewBox="0 0 714 102" width="100%" role="img" aria-label="ستين مربع تمثل ستين دقيقة، وثلث مربع واحد منها برتقالي"><defs><pattern id="mins" width="36" height="36" patternUnits="userSpaceOnUse"><rect width="30" height="30" rx="4" fill="#3A3533"></rect></pattern></defs><rect width="714" height="102" fill="url(#mins)"></rect><rect x="704" y="0" width="10" height="30" rx="3" fill="#FF6B2C"></rect></svg>
+<svg class="hr-s" viewBox="0 0 354 210" width="100%" role="img" aria-label="ستين مربع تمثل ستين دقيقة، وثلث مربع واحد منها برتقالي"><defs><pattern id="mins2" width="36" height="36" patternUnits="userSpaceOnUse"><rect width="30" height="30" rx="4" fill="#3A3533"></rect></pattern></defs><rect width="354" height="210" fill="url(#mins2)"></rect><rect x="344" y="0" width="10" height="30" rx="3" fill="#FF6B2C"></rect></svg>
+</div>
+</section>
+
+<section style="background: #171514">
+<div class="in sec">
+<h3 class="h3">موقع الزبون بضغطة زر، ومربوط بالفاتورة</h3>
+<p class="mut" style="font-size: 19px">تطبيق <span class="lat">Set My Location</span></p>
+<div class="loc" data-demo="loc" style="margin-top: 28px">
+<div class="map">
+<svg viewBox="0 0 700 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="خريطة توضيحية عليها دبوس موقع الزبون">
+<rect width="700" height="420" fill="#2A2624"></rect>
+<path d="M-20 330C120 300 130 200 250 210S420 330 520 270 640 90 720 100" fill="none" stroke="#4A3A32" stroke-width="64"></path>
+<g fill="none" stroke="#5A524D" stroke-width="12"><path d="M-10 90L710 40M-10 190L710 150M90-10L150 430M300-10L330 430M500-10L470 430M620-10L650 430"></path></g>
+<g fill="none" stroke="#443E3A" stroke-width="5"><path d="M-10 140L710 95M200-10L240 430M400-10L400 430M560-10L565 430M-10 270L710 225M-10 370L710 330"></path></g>
+<g class="pin v0"><ellipse cx="350" cy="226" rx="26" ry="8" fill="#0B0B0B"></ellipse><path d="M350 224C300 168 292 92 350 92S400 168 350 224Z" fill="#FF6B2C"></path><path d="M350 224C400 168 408 92 350 92C382 110 380 170 350 224Z" fill="#D94F14"></path><rect x="335" y="124" width="30" height="30" rx="4" fill="#FFFFFF"></rect></g>
+</svg>
+<button type="button" class="btn" data-run="1"><span class="lat">Set My Location</span></button>
+</div>
+<div class="paper">
+<div class="hd"><span>الفاتورة</span><span class="stat" data-stat="1">الموقع محفوظ</span></div>
+<div class="ln"><span>خط العرض</span><b class="v lat">33.3152</b></div>
+<div class="ln"><span>خط الطول</span><b class="v lat">44.3661</b></div>
+<div class="ln"><span>رابط الموقع</span><b class="v">جاهز</b></div>
+<div class="v" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding-top: 14px"><svg width="148" height="148" viewBox="0 0 37 37" shape-rendering="crispEdges" role="img" aria-label="رمز QR لموقع تجريبي ببغداد" style="flex: none"><rect width="37" height="37" fill="#FFFFFF"></rect><path d="M4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM13 4h1v1h-1zM16 4h1v1h-1zM19 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM4 5h1v1h-1zM10 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM21 5h1v1h-1zM22 5h1v1h-1zM23 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM23 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM26 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM14 8h1v1h-1zM17 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM19 11h1v1h-1zM20 11h1v1h-1zM21 11h1v1h-1zM22 11h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM12 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM24 12h1v1h-1zM25 12h1v1h-1zM26 12h1v1h-1zM30 12h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM9 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM18 13h1v1h-1zM22 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM29 13h1v1h-1zM32 13h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM10 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM17 14h1v1h-1zM18 14h1v1h-1zM20 14h1v1h-1zM21 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM27 14h1v1h-1zM30 14h1v1h-1zM31 14h1v1h-1zM32 14h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM8 15h1v1h-1zM11 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM24 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM27 15h1v1h-1zM31 15h1v1h-1zM8 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM21 16h1v1h-1zM23 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM27 16h1v1h-1zM29 16h1v1h-1zM31 16h1v1h-1zM32 16h1v1h-1zM4 17h1v1h-1zM6 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM13 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM29 17h1v1h-1zM32 17h1v1h-1zM4 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM10 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM17 18h1v1h-1zM22 18h1v1h-1zM25 18h1v1h-1zM26 18h1v1h-1zM28 18h1v1h-1zM29 18h1v1h-1zM31 18h1v1h-1zM32 18h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM12 19h1v1h-1zM16 19h1v1h-1zM17 19h1v1h-1zM19 19h1v1h-1zM20 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM27 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM5 20h1v1h-1zM7 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM13 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM29 20h1v1h-1zM31 20h1v1h-1zM32 20h1v1h-1zM6 21h1v1h-1zM7 21h1v1h-1zM11 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM15 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM22 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM32 21h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM14 22h1v1h-1zM17 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM31 22h1v1h-1zM32 22h1v1h-1zM5 23h1v1h-1zM6 23h1v1h-1zM11 23h1v1h-1zM14 23h1v1h-1zM15 23h1v1h-1zM17 23h1v1h-1zM19 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM24 23h1v1h-1zM26 23h1v1h-1zM27 23h1v1h-1zM29 23h1v1h-1zM31 23h1v1h-1zM4 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM14 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM18 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM14 25h1v1h-1zM15 25h1v1h-1zM16 25h1v1h-1zM17 25h1v1h-1zM18 25h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM30 25h1v1h-1zM31 25h1v1h-1zM32 25h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM7 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM15 26h1v1h-1zM16 26h1v1h-1zM18 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM31 26h1v1h-1zM32 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM16 27h1v1h-1zM17 27h1v1h-1zM18 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM29 27h1v1h-1zM31 27h1v1h-1zM32 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM15 28h1v1h-1zM18 28h1v1h-1zM21 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM4 29h1v1h-1zM6 29h1v1h-1zM7 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM14 29h1v1h-1zM15 29h1v1h-1zM21 29h1v1h-1zM22 29h1v1h-1zM24 29h1v1h-1zM27 29h1v1h-1zM28 29h1v1h-1zM30 29h1v1h-1zM31 29h1v1h-1zM32 29h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM7 30h1v1h-1zM8 30h1v1h-1zM10 30h1v1h-1zM12 30h1v1h-1zM14 30h1v1h-1zM17 30h1v1h-1zM20 30h1v1h-1zM21 30h1v1h-1zM22 30h1v1h-1zM23 30h1v1h-1zM24 30h1v1h-1zM27 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM15 31h1v1h-1zM20 31h1v1h-1zM21 31h1v1h-1zM22 31h1v1h-1zM23 31h1v1h-1zM24 31h1v1h-1zM26 31h1v1h-1zM31 31h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM7 32h1v1h-1zM8 32h1v1h-1zM9 32h1v1h-1zM10 32h1v1h-1zM12 32h1v1h-1zM14 32h1v1h-1zM16 32h1v1h-1zM19 32h1v1h-1zM20 32h1v1h-1zM21 32h1v1h-1zM22 32h1v1h-1zM23 32h1v1h-1zM24 32h1v1h-1zM25 32h1v1h-1zM27 32h1v1h-1zM31 32h1v1h-1zM32 32h1v1h-1z" fill="#111111"></path></svg><span style="flex: 1 1 90px; font-weight: 700">السائق يمسح رمز QR ويتوكل</span></div>
+</div>
+</div>
+<p class="mut" style="font-size: 15px; margin-top: 12px">الخريطة والموقع للتوضيح.</p>
+<div class="trio">
+<div><h4>المشكلة</h4><p class="mut">المندوب كان ينشئ الزبون ويدوّر على موقعه بنفسه، فالشغلة تاخذ وقت وتطلع بيها أخطاء بالمواقع.</p></div>
+<div><h4>الچارة</h4><p class="mut">بضغطة زر، موقع المندوب يصير موقع الزبون: التطبيق يملي خطوط الطول والعرض، ويسوي رابط للموقع، ويطبع رمز QR على الفاتورة.</p></div>
+<div><h4>النتيجة</h4><p class="mut">وقت تسجيل الزبون قلّ، وأخطاء المواقع انتهت، والسائق يمسح رمز QR ويتوكل.</p></div>
+</div>
+<div class="ask"><b>مندوبينك يعانون من المواقع؟</b><a class="btn" href="https://wa.me/9647824470534?text=%D9%87%D9%84%D9%88%20%DA%86%D8%A7%D8%B1%D8%A9%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%B2%D8%A8%D9%88%D9%86%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%85%D8%AB%D9%84%D9%87%3A%20">راسلنا واتساب</a></div>
+</div>
+</section>
+
+<section id="services" class="in sec">
+<h2 class="h2">شنو نسوي؟</h2>
+<div class="serv">
+<div><h3 class="h3">تطبيقات مخصصة</h3><p class="mut" style="margin-top: 8px">نبني تطبيق على أودو مفصّل على شغلك بالضبط، يختصر الخطوات اليدوية المكررة ويخلي المهمة اللي تاخذ ساعات تخلص بثواني.</p></div>
+<div><h3 class="h3">تعديلات على الموديولات</h3><p class="mut" style="margin-top: 8px">نعدّل الموديولات الموجودة عندك حتى تمشي ويا طريقة شغل شركتك، بدل ما فريقك يتأقلم ويا نظام ما يناسبه.</p></div>
+</div>
+</section>
+
+<section id="story" style="background: #171514">
+<div class="in sec">
+<h2 class="h2">من مهندس اتصالات لصانع چارات</h2>
+<p class="mut" style="max-width: 700px; margin-top: 8px">چارة ما بدت كشركة. بدت من شغل يومي على أودو، ومن كل مشكلة كان لازم تنحل.</p>
+<ol class="line">
+<li><b>هندسة اتصالات</b><span class="mut">الأساس: أنظمة وإشارات وشبكات.</span></li>
+<li><b>IT</b><span class="mut">أول شغل، ومن هنا بدت القصة.</span></li>
+<li><b>مسؤول أودو</b><span class="mut">صار النظام مسؤوليتي.</span></li>
+<li><b>إعداد وتهيئة</b><span class="mut">تعلّمت أضبط أودو على شغل الشركة.</span></li>
+<li><b>تعديلات</b><span class="mut">بديت أعدّل الموديولات حسب الحاجة.</span></li>
+<li><b style="color: #FF6B2C">تطبيقات</b><span class="mut">هسه أبني تطبيقات توفّر الوقت وتحل المشاكل.</span></li>
+</ol>
+</div>
+</section>
+
+<section class="in sec how">
+<svg viewBox="12 18 90 84" width="100%" style="display: block; max-width: 400px; margin: 0 auto" role="img" aria-label="حرف الچيم من شعار چارة، ونقاطه الثلاث مرقمة بالخطوات"><path d="M98 30 H46 Q24 30 24 52 V68 Q24 90 46 90 H98" fill="none" stroke="#F4F3F0" stroke-width="16"></path><g fill="#FF6B2C"><rect x="74" y="44" width="14" height="14" rx="2"></rect><rect x="54" y="44" width="14" height="14" rx="2"></rect><rect x="64" y="62" width="14" height="14" rx="2"></rect></g><g fill="#111111" font-family="Space Grotesk, sans-serif" font-weight="600" font-size="8" text-anchor="middle"><text x="81" y="54">1</text><text x="61" y="54">2</text><text x="71" y="72">3</text></g></svg>
+<div>
+<h2 class="h2">ثلاث خطوات، مثل نقاط الچيم</h2>
+<ol style="margin-top: 16px">
+<li><span class="sq" aria-hidden="true">1</span><div><h3 style="font-size: 22px">نفهم المشكلة</h3><p class="mut">نقعد وياك ونشوف شلون يمشي الشغل هسه، ووين يضيع الوقت.</p></div></li>
+<li><span class="sq" aria-hidden="true">2</span><div><h3 style="font-size: 22px">نسوي چارة</h3><p class="mut">نصمم التطبيق أو التعديل على أودو حسب شغلك بالضبط.</p></div></li>
+<li><span class="sq" aria-hidden="true">3</span><div><h3 style="font-size: 22px">نسلّم ونتابع</h3><p class="mut">نشغّله وياك، ونتأكد إن فريقك مرتاح عليه.</p></div></li>
+</ol>
+</div>
+</section>
+</main>
+
+<section id="contact" class="talk">
+<div class="in">
+<div><h2 class="h2">عندك مشكلة بأودو؟</h2><p style="font-size: 20px">احچيلنا عنها، وخلي الچارة علينا.</p></div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<a href="https://wa.me/9647824470534"><span>واتساب</span><span class="lat">+964 782 447 0534</span></a>
+<a href="mailto:yazenalaa508@gmail.com"><span>إيميل</span><span class="lat">yazenalaa508@gmail.com</span></a>
+</div>
+</div>
+</section>
+<footer class="in" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-block: 32px"><div style="display: flex; align-items: center; gap: 14px; direction: ltr"><svg viewBox="0 0 120 120" width="52" height="52" role="img" aria-label="رمز چارة"><path d="M98 30 H46 Q24 30 24 52 V68 Q24 90 46 90 H98" fill="none" stroke="#FFFFFF" stroke-width="16"></path><rect class="a-dot" style="--d: 0.30s" x="54" y="44" width="14" height="14" rx="2" fill="#FF6B2C"></rect><rect class="a-dot" style="--d: 0.42s" x="74" y="44" width="14" height="14" rx="2" fill="#FF6B2C"></rect><rect class="a-dot" style="--d: 0.54s" x="64" y="62" width="14" height="14" rx="2" fill="#FF6B2C"></rect></svg><div class="wm" style="display: flex; flex-direction: column; gap: 8px; direction: ltr; transform: skewX(-12deg)"><svg viewBox="0 -10 346 86" width="150" height="37" role="img" aria-label="CHARA"><g fill="none" stroke="#FFFFFF" stroke-width="16"><path d="M50 0 H24 Q6 0 6 18 V42 Q6 60 24 60 H50"></path><path d="M78 -8 V68 M122 -8 V68 M78 30 H122"></path><path d="M150 68 V18 Q150 0 168 0 H176 Q194 0 194 18 V68"></path><path d="M222 68 V0 H248 Q266 0 266 16 Q266 32 248 32 H222 M244 32 L266 68"></path><path d="M294 68 V18 Q294 0 312 0 H320 Q338 0 338 18 V68"></path></g><rect x="164" y="30" width="16" height="16" rx="2" fill="#FF6B2C"></rect><rect x="308" y="30" width="16" height="16" rx="2" fill="#FF6B2C"></rect></svg><div style="width: 150px; display: flex; align-items: center; gap: 6px; direction: ltr"><div style="flex: 1; height: 2px; background: #FF6B2C"></div><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 11px; letter-spacing: 4px; line-height: 1.2; color: #D6D6DA">TECH</span></div></div></div><span class="mut" style="font-size: 15px">لكل مشكلة چارة · حلول أودو</span></footer>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" integrity="sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu" crossorigin="anonymous"></script>
+<script>
+class DCLogic {}
+class Component extends DCLogic {
+componentDidMount() {
+this._ts = []; this._ios = []; this._off = [];
+this.start3D();
+document.querySelectorAll('[data-demo]').forEach((el) => this.demo(el));
+}
+demo(el) {
+const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const btn = el.querySelector('[data-run]'), stat = el.querySelector('[data-stat]');
+const num = el.querySelector('[data-num]'), unit = el.querySelector('[data-unit]');
+const parts = Array.from(el.querySelectorAll('.pin, .v')), done = stat.textContent;
+let mine = [], raf = 0;
+const pad = (n) => String(n).padStart(2, '0');
+const run = () => {
+if (reduce) return;
+mine.forEach(clearTimeout); mine = []; cancelAnimationFrame(raf);
+parts.forEach((p) => p.classList.remove('on'));
+el.classList.add('wait'); stat.textContent = 'يشتغل';
+parts.forEach((p, i) => { const t = setTimeout(() => { p.classList.add('on'); if (i === parts.length - 1) { stat.textContent = done; el.classList.remove('wait'); } }, 500 + i * 450); mine.push(t); this._ts.push(t); });
+if (num) {
+const t0 = performance.now(), dur = 2300;
+const step = (now) => {
+const p = Math.min(1, Math.max(0, (now - t0) / dur)), s = Math.round(3600 - 3580 * (1 - Math.pow(1 - p, 4)));
+num.textContent = s >= 60 ? pad(Math.floor(s / 60)) + ':' + pad(s % 60) : String(s);
+unit.textContent = s >= 60 ? 'دقيقة' : 'ثانية';
+if (p < 1) raf = this._raf = requestAnimationFrame(step);
+};
+raf = this._raf = requestAnimationFrame(step);
+}
+};
+btn.addEventListener('click', run);
+this._off.push(() => btn.removeEventListener('click', run));
+if (!reduce && 'IntersectionObserver' in window) {
+const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); run(); } }, { threshold: 0.6 });
+io.observe(stat.closest('.paper')); this._ios.push(io);
+}
+}
+start3D() {
+const self = this;
+try {
+const cv = document.querySelector('[data-logo3d]');
+if (!window.THREE || !cv) return;
+  const T = THREE;
+  const renderer = new T.WebGLRenderer({ canvas: cv, antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.outputEncoding = T.sRGBEncoding;
+  const scene = new T.Scene();
+  const camera = new T.PerspectiveCamera(32, 1, 1, 5000);
+
+  scene.add(new T.HemisphereLight(0xfff4ea, 0x1a1410, 0.75));
+  const key = new T.DirectionalLight(0xffffff, 1.15); key.position.set(-260, 320, 520); scene.add(key);
+  const rim = new T.DirectionalLight(0xff6b2c, 0.9); rim.position.set(420, -120, -260); scene.add(rim);
+  const fill = new T.DirectionalLight(0xffffff, 0.25); fill.position.set(300, 80, 300); scene.add(fill);
+
+  const lin = (h) => new T.Color(h).convertSRGBToLinear();
+  const WHITE = new T.MeshStandardMaterial({ color: lin(0xf2f0ec), roughness: 0.4, metalness: 0.1 });
+  const ORANGE = new T.MeshStandardMaterial({ color: lin(0xff6b2c), roughness: 0.45, metalness: 0.05, emissive: lin(0x8a2600), emissiveIntensity: 0.6 });
+
+  const P = (x, y) => new T.Vector2(x, -y);
+  function extrude(shape, depth, mat) {
+    const g = new T.ExtrudeGeometry(shape, { depth, bevelEnabled: true, bevelThickness: 1.2, bevelSize: 1, bevelSegments: 2, curveSegments: 20 });
+    g.translate(0, 0, -depth / 2);
+    return new T.Mesh(g, mat);
+  }
+  function bar(x1, y1, x2, y2, w, e1, e2, depth, mat) {
+    const dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy), ux = dx / L, uy = dy / L;
+    const ax = x1 - ux * e1, ay = y1 - uy * e1, bx = x2 + ux * e2, by = y2 + uy * e2;
+    const nx = -uy * w / 2, ny = ux * w / 2;
+    const s = new T.Shape([P(ax + nx, ay + ny), P(bx + nx, by + ny), P(bx - nx, by - ny), P(ax - nx, ay - ny)]);
+    return extrude(s, depth, mat);
+  }
+  function arc(cx, cy, r, a0, a1, w, depth, mat) {
+    const s = new T.Shape(), n = 18, ro = r + w / 2, ri = r - w / 2, rad = Math.PI / 180;
+    for (let i = 0; i <= n; i++) { const a = (a0 + (a1 - a0) * i / n) * rad; const p = P(cx + ro * Math.cos(a), cy + ro * Math.sin(a)); i ? s.lineTo(p.x, p.y) : s.moveTo(p.x, p.y); }
+    for (let i = n; i >= 0; i--) { const a = (a0 + (a1 - a0) * i / n) * rad; const p = P(cx + ri * Math.cos(a), cy + ri * Math.sin(a)); s.lineTo(p.x, p.y); }
+    return extrude(s, depth, mat);
+  }
+  function box(x, y, w, h, depth, mat) {
+    return extrude(new T.Shape([P(x, y), P(x + w, y), P(x + w, y + h), P(x, y + h)]), depth, mat);
+  }
+  const group = (items, cx, cy) => { const g = new T.Group(); items.forEach((m) => { m.position.x -= cx; m.position.y += cy; g.add(m); }); g.position.set(cx, -cy, 0); return g; };
+
+  // the چ mark, 120 units square
+  const D1 = 22, W1 = 16;
+  const bowl = group([
+    bar(46, 30, 98, 30, W1, 0, 0, D1, WHITE),
+    arc(46, 52, 22, 180, 270, W1, D1, WHITE),
+    bar(24, 52, 24, 68, W1, 0, 0, D1, WHITE),
+    arc(46, 68, 22, 90, 180, W1, D1, WHITE),
+    bar(46, 90, 98, 90, W1, 0, 0, D1, WHITE)
+  ], 60, 60);
+  const dots = [[54, 44], [74, 44], [64, 62]].map(([x, y]) => group([box(x, y, 14, 14, 16, ORANGE)], x + 7, y + 7));
+  dots.forEach((d) => { d.position.z = 6; });
+  const markInner = new T.Group(); markInner.add(bowl, ...dots); markInner.position.set(-60, 60, 0);
+  const markG = new T.Group(); markG.add(markInner); markG.position.set(60, -60, 0);
+
+  // CHARA letters, drawn on the 346-wide wordmark grid, then slanted
+  const W2 = 16, D2 = 18;
+  const letterParts = [
+    [bar(24, 0, 50, 0, W2, 0, 0, D2, WHITE), arc(24, 18, 18, 180, 270, W2, D2, WHITE), bar(6, 18, 6, 42, W2, 0, 0, D2, WHITE), arc(24, 42, 18, 90, 180, W2, D2, WHITE), bar(24, 60, 50, 60, W2, 0, 0, D2, WHITE)],
+    [bar(78, -8, 78, 68, W2, 0, 0, D2, WHITE), bar(122, -8, 122, 68, W2, 0, 0, D2, WHITE), bar(78, 30, 122, 30, W2, 0, 0, D2, WHITE)],
+    [bar(150, 68, 150, 18, W2, 0, 0, D2, WHITE), arc(168, 18, 18, 180, 270, W2, D2, WHITE), bar(168, 0, 176, 0, W2, 0, 0, D2, WHITE), arc(176, 18, 18, 270, 360, W2, D2, WHITE), bar(194, 18, 194, 68, W2, 0, 0, D2, WHITE), box(164, 30, 16, 16, D2 + 4, ORANGE)],
+    [bar(222, 68, 222, 0, W2, 0, W2 / 2, D2, WHITE), bar(222, 0, 248, 0, W2, 0, 0, D2, WHITE), arc(248, 16, 16, 270, 450, W2, D2, WHITE), bar(248, 32, 222, 32, W2, 0, W2 / 2, D2, WHITE), bar(244, 32, 266, 68, W2, 0, 0, D2, WHITE)],
+    [bar(294, 68, 294, 18, W2, 0, 0, D2, WHITE), arc(312, 18, 18, 180, 270, W2, D2, WHITE), bar(312, 0, 320, 0, W2, 0, 0, D2, WHITE), arc(320, 18, 18, 270, 360, W2, D2, WHITE), bar(338, 18, 338, 68, W2, 0, 0, D2, WHITE), box(308, 30, 16, 16, D2 + 4, ORANGE)]
+  ];
+  const centers = [28, 100, 172, 244, 316];
+  const letters = letterParts.map((parts, i) => group(parts, centers[i], 30));
+  const W3 = 5, D3 = 7;
+  const line = group([box(0, 92, 214, 6, 8, ORANGE)], 0, 95);
+  const techParts = [
+    [bar(234, 84, 252, 84, W3, W3 / 2, W3 / 2, D3, WHITE), bar(243, 84, 243, 102, W3, 0, W3 / 2, D3, WHITE)],
+    [bar(262, 84, 262, 102, W3, W3 / 2, W3 / 2, D3, WHITE), bar(262, 84, 277, 84, W3, 0, W3 / 2, D3, WHITE), bar(262, 93, 274, 93, W3, 0, 0, D3, WHITE), bar(262, 102, 277, 102, W3, 0, W3 / 2, D3, WHITE)],
+    [bar(287, 84, 287, 102, W3, W3 / 2, W3 / 2, D3, WHITE), bar(287, 84, 302, 84, W3, 0, W3 / 2, D3, WHITE), bar(287, 102, 302, 102, W3, 0, W3 / 2, D3, WHITE)],
+    [bar(312, 84, 312, 102, W3, W3 / 2, W3 / 2, D3, WHITE), bar(328, 84, 328, 102, W3, W3 / 2, W3 / 2, D3, WHITE), bar(312, 93, 328, 93, W3, 0, 0, D3, WHITE)]
+  ];
+  const tech = group(techParts.flat(), 281, 93);
+  const wordInner = new T.Group(); wordInner.add(...letters, line, tech);
+  const shear = new T.Group(); shear.add(wordInner);
+  shear.matrixAutoUpdate = false;
+  const wordG = new T.Group(); wordG.add(shear);
+  wordG.position.set(165, -13, 0);
+
+  const lock = new T.Group(); lock.add(markG, wordG);
+  const pivot = new T.Group(); pivot.add(lock);
+  lock.position.set(-255, 60, 0);
+  scene.add(pivot);
+
+  const sc2 = document.createElement('canvas'); sc2.width = sc2.height = 128;
+  const g2 = sc2.getContext('2d'); const rg = g2.createRadialGradient(64, 64, 0, 64, 64, 64);
+  rg.addColorStop(0, 'rgba(0,0,0,0.9)'); rg.addColorStop(0.45, 'rgba(0,0,0,0.5)'); rg.addColorStop(1, 'rgba(0,0,0,0)');
+  g2.fillStyle = rg; g2.fillRect(0, 0, 128, 128);
+  const glow = new T.Mesh(new T.PlaneGeometry(2, 2), new T.MeshBasicMaterial({ map: new T.CanvasTexture(sc2), transparent: true, opacity: 0, depthWrite: false }));
+  glow.rotation.x = -Math.PI / 2;
+  const shadowG = new T.Group(); shadowG.add(glow); shadowG.position.set(0, -118, 0); scene.add(shadowG);
+
+  const clamp01 = (v) => Math.max(0, Math.min(1, v));
+  const prog = (t, a, d) => clamp01((t - a) / d);
+  const outCubic = (p) => 1 - Math.pow(1 - p, 3);
+  const outBack = (p) => { const c = 1.6; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
+  const outBounce = (p) => { const n = 7.5625, d = 2.75; if (p < 1 / d) return n * p * p; if (p < 2 / d) return n * (p -= 1.5 / d) * p + .75; if (p < 2.5 / d) return n * (p -= 2.25 / d) * p + .9375; return n * (p -= 2.625 / d) * p + .984375; };
+  const REST_Y = -0.34, REST_X = 0.16;
+  let tiltX = 0, tiltY = 0, curTX = 0, curTY = 0;
+
+  function frame(t) {
+    const s = prog(t, 0, 1.8), se = outBack(s);
+    markG.rotation.y = (1 - outCubic(s)) * -3.2;
+    markG.rotation.x = (1 - outCubic(s)) * 0.5;
+    const sc = 0.5 + 0.5 * se; markG.scale.set(sc, sc, sc);
+    markG.visible = t > 0.02;
+    dots.forEach((d, n) => {
+      const p = prog(t, 1.25 + n * 0.16, 0.9);
+      d.visible = p > 0;
+      d.position.y = (-(n === 2 ? 69 : 51)) + (1 - outBounce(p)) * 280;
+      d.rotation.x = (1 - outCubic(p)) * 4.2;
+      d.rotation.y = (1 - outCubic(p)) * 1.6;
+    });
+    letters.forEach((l, n) => {
+      const p = prog(t, 2.0 + n * 0.11, 0.7), e = outBack(p);
+      l.visible = p > 0;
+      l.scale.set(Math.max(0.001, e), Math.max(0.001, e), Math.max(0.001, e));
+      l.rotation.x = (1 - outCubic(p)) * -1.4;
+    });
+    const lp = outCubic(prog(t, 3.0, 0.7));
+    line.scale.set(Math.max(0.001, lp), 1, 1); line.visible = lp > 0;
+    const tp = outBack(prog(t, 3.3, 0.6)); tech.visible = tp > 0; tech.scale.set(Math.max(.001, tp), Math.max(.001, tp), Math.max(.001, tp));
+    const k = Math.tan(12 * Math.PI / 180);
+    shear.matrix.set(1, k, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1); shear.matrixWorldNeedsUpdate = true;
+    const idle = Math.max(0, t - 4.2);
+    const ramp = clamp01(idle / 1.2);
+    pivot.rotation.y = REST_Y + Math.sin(idle * 0.7) * 0.6 * ramp + curTY;
+    pivot.rotation.x = REST_X + Math.sin(idle * 0.5 + 1) * 0.12 * ramp + curTX;
+    pivot.position.y = Math.sin(idle * 1.2) * 10 * ramp;
+    const bob = pivot.position.y;
+    const appear = 0.55 * outCubic(prog(t, 0.3, 1.6)) + 0.45 * outCubic(prog(t, 2.0, 1.2));
+    shadowG.rotation.y = pivot.rotation.y;
+    const lift = 1 - bob * 0.015;
+    glow.scale.set(290 * appear * lift + 0.01, 40 * appear * lift + 0.01, 1);
+    glow.material.opacity = 0.8 * appear * Math.max(0.3, 1 - bob * 0.03);
+    renderer.render(scene, camera);
+  }
+
+  function resize() {
+    const w = cv.clientWidth || 1, h = cv.clientHeight || 1;
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h;
+    const halfW = 300, halfH = 132, fov = camera.fov * Math.PI / 180;
+    const dH = halfH / Math.tan(fov / 2), dW = halfW / (Math.tan(fov / 2) * camera.aspect);
+    camera.position.set(0, 0, Math.max(dH, dW) * 1.12);
+    camera.lookAt(0, 0, 0);
+    camera.updateProjectionMatrix();
+  }
+  resize();
+  self._ro3 = new ResizeObserver(resize); self._ro3.observe(cv);
+  self._r3 = renderer;
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const start = performance.now();
+  const loop = (now) => {
+    curTX += (tiltX - curTX) * 0.08; curTY += (tiltY - curTY) * 0.08;
+    if (cv.getBoundingClientRect().bottom > 0) frame(reduce ? 5.4 + (now - start) / 1000 * 0.6 : (now - start) / 1000);
+    self._raf3 = requestAnimationFrame(loop);
+  };
+  self._raf3 = requestAnimationFrame(loop);
+  cv.addEventListener('pointermove', (e) => {
+    const r = cv.getBoundingClientRect();
+    tiltY = ((e.clientX - r.left) / r.width - 0.5) * 1.1;
+    tiltX = ((e.clientY - r.top) / r.height - 0.5) * 0.6;
+  });
+  cv.addEventListener('pointerleave', () => { tiltX = 0; tiltY = 0; });
+} catch (e) {}
+}
+
+componentWillUnmount() {
+cancelAnimationFrame(this._raf3); cancelAnimationFrame(this._raf);
+if (this._ro3) this._ro3.disconnect();
+if (this._r3) this._r3.dispose();
+(this._ts || []).forEach(clearTimeout);
+(this._ios || []).forEach((io) => io.disconnect());
+(this._off || []).forEach((f) => f());
+}
+renderVals() { return {}; }
+}
+new Component().componentDidMount();
+</script>
+</body>
+</html>
