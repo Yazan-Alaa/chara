@@ -1,4 +1,5 @@
-// CHARA TECH site script. Strings that the demos write come from the page language.
+// CHARA TECH site script. Animations run for everyone, including devices with reduced motion turned on (owner's choice).
+// Strings that the demos write come from the page language.
 var L = document.documentElement.lang === 'en'
   ? { working: 'Running', min: 'min', sec: 'seconds' }
   : { working: 'يشتغل', min: 'دقيقة', sec: 'ثانية' };
@@ -15,14 +16,12 @@ io.observe(show); this._ios.push(io);
 }
 }
 demo(el) {
-const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const btn = el.querySelector('[data-run]'), stat = el.querySelector('[data-stat]');
 const num = el.querySelector('[data-num]'), unit = el.querySelector('[data-unit]');
 const parts = Array.from(el.querySelectorAll('.pin, .v')), done = stat.textContent;
 let mine = [], raf = 0;
 const pad = (n) => String(n).padStart(2, '0');
 const run = () => {
-if (reduce) return;
 mine.forEach(clearTimeout); mine = []; cancelAnimationFrame(raf);
 parts.forEach((p) => p.classList.remove('on'));
 el.classList.add('wait'); stat.textContent = L.working;
@@ -40,7 +39,7 @@ raf = this._raf = requestAnimationFrame(step);
 };
 btn.addEventListener('click', run);
 this._off.push(() => btn.removeEventListener('click', run));
-if (!reduce && 'IntersectionObserver' in window) {
+if ('IntersectionObserver' in window) {
 const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); run(); } }, { threshold: 0.6 });
 io.observe(stat.closest('.paper')); this._ios.push(io);
 }
@@ -209,11 +208,10 @@ if (!window.THREE || !cv) return;
   resize();
   self._ro3 = new ResizeObserver(resize); self._ro3.observe(cv);
   self._r3 = renderer;
-  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const start = performance.now();
   const loop = (now) => {
     curTX += (tiltX - curTX) * 0.08; curTY += (tiltY - curTY) * 0.08;
-    if (cv.getBoundingClientRect().bottom > 0) frame(reduce ? 5.4 + (now - start) / 1000 * 0.6 : (now - start) / 1000);
+    if (cv.getBoundingClientRect().bottom > 0) frame((now - start) / 1000);
     self._raf3 = requestAnimationFrame(loop);
   };
   self._raf3 = requestAnimationFrame(loop);
@@ -244,8 +242,7 @@ new Component().componentDidMount();
   var onScroll = function () { if (nav) nav.classList.toggle('stuck', window.scrollY > 24); };
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
   var els = document.querySelectorAll('.rv');
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reduce || !('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('seen'); }); }
+  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('seen'); }); }
   else {
     var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('seen'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
     els.forEach(function (e) { io.observe(e); });

@@ -5,6 +5,7 @@ Both pages share one layout; every visible string is written as T(ar, en).
 Edit the text here, then run:  python3 scripts/build.py
 Shared styles live in assets/site.css and the script in assets/site.js.
 """
+import hashlib
 import os
 import re
 from urllib.parse import quote
@@ -19,6 +20,12 @@ EMAIL = 'yazenalaa508@gmail.com'
 def part(name):
     with open(os.path.join(PARTS, name), encoding='utf-8') as f:
         return f.read()
+
+
+def ver(path):
+    """Short content hash, so browsers fetch the new file after each change."""
+    with open(os.path.join(ROOT, path), 'rb') as f:
+        return hashlib.sha1(f.read()).hexdigest()[:8]
 
 
 def T(ar, en):
@@ -258,7 +265,7 @@ def page(lang):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&amp;family=Space+Grotesk:wght@500;600&amp;display=swap">
-<link rel="stylesheet" href="{other}assets/site.css">
+<link rel="stylesheet" href="{other}assets/site.css?v={ver('assets/site.css')}">
 <script type="application/ld+json">{{"@context":"https://schema.org","@graph":[{{"@type":"Organization","name":"CHARA TECH","url":"{SITE}","logo":"{SITE}favicon.svg","email":"{EMAIL}","telephone":"+{WA}","sameAs":[]}},{{"@type":"FAQPage","inLanguage":"{lang}","mainEntity":[{faq_ld}]}}]}}</script>
 </head>
 <body>
@@ -419,7 +426,7 @@ def page(lang):
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" integrity="sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu" crossorigin="anonymous"></script>
-<script src="{other}assets/site.js"></script>
+<script src="{other}assets/site.js?v={ver('assets/site.js')}"></script>
 </body>
 </html>
 '''
